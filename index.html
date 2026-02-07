@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Café Artisan - Découvrez nos cafés d'exception</title>
+    <meta
+      name="description"
+      content="Découvrez notre sélection de cafés artisanaux. Des saveurs authentiques pour les amateurs de café."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav-container">
+        <div class="logo">Café<span>Artisan</span></div>
+        <nav class="nav">
+          <a href="#accueil">Accueil</a>
+          <a href="#apropos">À propos</a>
+          <a href="#ou-nous-trouver">Où nous trouver</a>
+          <a href="#contact">Contactez-nous</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Accueil -->
+      <section id="accueil" class="section hero">
+        <div class="container hero-content">
+          <div class="hero-text-content">
+            <h1 class="hero-title">
+              Découvrez l'art du <span>café authentique</span>
+            </h1>
+            <p class="hero-subtitle">
+              Des saveurs exceptionnelles, torréfiées avec passion pour vous offrir une expérience unique à chaque tasse.
+            </p>
+            <p class="hero-description">
+              Plongez dans un monde de saveurs riches et complexes. Nos cafés sont soigneusement sélectionnés 
+              et torréfiés selon des méthodes artisanales traditionnelles pour préserver leur caractère unique.
+            </p>
+            <div class="hero-actions">
+              <a href="#apropos" class="btn primary">Découvrir nos cafés</a>
+              <a href="#contact" class="btn secondary">Commander maintenant</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- À propos -->
+      <section id="apropos" class="section section-alt">
+        <div class="container">
+          <h2>À propos de notre café</h2>
+          <div class="about-content">
+            <div class="about-text">
+              <p>
+                Chez Café Artisan, nous croyons que chaque grain de café raconte une histoire. 
+                Notre passion pour le café nous pousse à rechercher les meilleurs grains du monde entier, 
+                en privilégiant des méthodes de culture durables et respectueuses de l'environnement.
+              </p>
+              <p>
+                Chaque lot est torréfié avec soin dans notre atelier, en respectant les caractéristiques 
+                uniques de chaque origine. Que vous préfériez un espresso corsé, un café filtre doux 
+                ou une préparation à froid rafraîchissante, nous avons le café parfait pour vous.
+              </p>
+              <p>
+                Notre engagement envers la qualité et l'authenticité se reflète dans chaque tasse que nous servons. 
+                Rejoignez-nous dans cette aventure gustative et découvrez pourquoi le café artisanal fait toute la différence.
+              </p>
+            </div>
+            <div class="slide-container">
+              <div class="slide-wrapper">
+                <div class="slide-item active">
+                  <img src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg" alt="Café espresso" />
+                </div>
+                <div class="slide-item">
+                  <img src="https://images.pexels.com/photos/302904/pexels-photo-302904.jpeg" alt="Grains de café" />
+                </div>
+                <div class="slide-item">
+                  <img src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg" alt="Café latte" />
+                </div>
+                <div class="slide-item">
+                  <img src="https://images.pexels.com/photos/302904/pexels-photo-302904.jpeg" alt="Torréfaction" />
+                </div>
+              </div>
+              <div class="slide-indicators">
+                <span class="indicator active" data-slide="0"></span>
+                <span class="indicator" data-slide="1"></span>
+                <span class="indicator" data-slide="2"></span>
+                <span class="indicator" data-slide="3"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Où nous trouver -->
+      <section id="ou-nous-trouver" class="section">
+        <div class="container">
+          <h2>Où nous trouver</h2>
+          <p class="section-intro">
+            Visitez notre boutique pour découvrir nos cafés en personne et profiter de conseils personnalisés.
+          </p>
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937606!2d2.2922926156743894!3d48.85837007928746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1234567890123!5m2!1sfr!2sfr"
+              width="100%"
+              height="450"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Localisation de Café Artisan"
+            ></iframe>
+          </div>
+          <div class="location-info">
+            <div class="info-card">
+              <h3>Adresse</h3>
+              <p>123 Rue du Café<br />75001 Paris, France</p>
+            </div>
+            <div class="info-card">
+              <h3>Horaires</h3>
+              <p>Lundi - Vendredi: 8h - 19h<br />Samedi - Dimanche: 9h - 20h</p>
+            </div>
+            <div class="info-card">
+              <h3>Téléphone</h3>
+              <p>+33 1 23 45 67 89</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contactez-nous -->
+      <section id="contact" class="section section-alt">
+        <div class="container contact-center">
+          <h2>Contactez-nous</h2>
+          <p class="section-intro">
+            Une question ? Une demande spéciale ? N'hésitez pas à nous contacter, nous serons ravis de vous répondre.
+          </p>
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Nom complet</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Votre nom"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Adresse e-mail</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="votre.email@example.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="subject">Sujet</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Sujet de votre message"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Votre message..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn primary">Envoyer le message</button>
+            <p class="form-feedback" id="form-feedback"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>&copy; <span id="year"></span> Café Artisan. Tous droits réservés.</p>
+        <p class="footer-subtitle">Torréfié avec passion depuis 2020</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
